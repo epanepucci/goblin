@@ -4,6 +4,12 @@ Issue 38, Vol.5, No.7 from July 1983.
 
 Me and my brother implemented (copied) the Commodore VIC-20 version of it. Which we eventually modified to cheat the game.
 
+## Screenshots
+[Initial](./static/initial.png)
+[Play](./static/play.png)
+
+
+## Implementation
 This version was created by Claude:
 
   1. You described the game — pasted the original 1983 "Goblin" BASIC game description (VIC-20, C64, Atari, TI, Apple II). Goblin moves     
