@@ -5,8 +5,8 @@ Issue 38, Vol.5, No.7 from July 1983.
 Me and my brother implemented (copied) the Commodore VIC-20 version of it. Which we eventually modified to cheat the game.
 
 ## Screenshots
-[Initial](./static/initial.png)
-[Play](./static/play.png)
+![Initial](./static/initial.png)
+![Play](./static/play.png)
 
 
 ## Implementation
