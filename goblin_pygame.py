@@ -83,8 +83,8 @@ def _mouth_pts(cx: int, cy: int, rad: int, happy: bool) -> list[tuple[int, int]]
     my  = cy + rad // 3          # mouth centre y (below face centre)
     # t from 0→π: sin positive → arc dips downward on screen = frown
     # t from π→2π: sin negative → arc rises upward on screen = smile
-    sa  = math.pi if happy else 0.0
-    ea  = 2 * math.pi if happy else math.pi
+    sa  = 0.0 if happy else math.pi
+    ea  = math.pi if happy else 2 * math.pi
     pts = []
     for i in range(13):
         t   = sa + (ea - sa) * i / 12
